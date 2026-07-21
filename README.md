@@ -21,15 +21,21 @@ Tenho experiência construindo produtos web com **React, TypeScript, Node.js, Ex
 **Integrações:** Mercado Pago, PagBank, Asaas, Resend, Firebase, AWS S3  
 **Ferramentas:** Git, GitHub, Vercel, Railway
 
-## Projetos em destaque
+## Projetos profissionais em destaque
 
 | Projeto | Descrição | Stack |
 | --- | --- | --- |
 | [Portfólio](https://ffelixlucas.github.io/) | Portfólio profissional com projetos, stack, integrações e experiência. | HTML, CSS, JavaScript |
-| [Premia](https://premia-app.vercel.app/rifa/9) | Plataforma de rifas online com página pública, reserva de números, painel administrativo e controle de disponibilidade. | React, Vite, Express, JWT, PostgreSQL |
+| Capoeira Base | SaaS privado para escolas de capoeira com multi-organização, alunos, eventos, loja, pagamentos, permissões, webhooks e painel administrativo. | TypeScript, Express, React, MySQL, RBAC |
+| Sistema Login | Plataforma privada de acesso e assinaturas para produto digital, com autenticação, pagamentos, relatórios, arquivos e automações operacionais. | React, Express, MySQL, Sequelize, JWT |
+| [LT CashFlow](https://github.com/ffelixlucas/LT-CASHFLOW) | Sistema financeiro pessoal/familiar com extrato, saldo, categorias, conciliação, importação e validações compartilhadas em monorepo. | Next.js, TypeScript, Drizzle, NextAuth, Zod |
+| [Premia](https://premia-app.vercel.app/rifa/9) | Plataforma de rifas online com página pública, reserva de números, painel administrativo, autenticação e controle de disponibilidade. | React, Vite, Express, JWT, PostgreSQL |
 | [Capoeira Nota 10](https://capoeiranota10.com.br/) | Site institucional com foco em presença digital, performance, SEO e apresentação comercial. | Vite, TypeScript, Tailwind, GSAP |
 | [Future Trade](https://futuretrade.com.br/) | Landing page comercial com comunicação direta e apresentação institucional. | Vite, Tailwind CSS, JavaScript |
-| LT CashFlow | Sistema financeiro pessoal/familiar com extrato, saldo, categorias, conciliação e importação. | Next.js, TypeScript, Drizzle, NextAuth |
+
+## Curadoria do GitHub
+
+Meu GitHub prioriza projetos que demonstram construção de produto, backend, banco de dados, integrações, pagamentos, autenticação, dashboards e deploy. Repositórios de estudo básico e experimentos ficam fora dos destaques públicos para manter a leitura do perfil objetiva.
 
 ## Contato
 
