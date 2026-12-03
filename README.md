@@ -1,44 +1,19 @@
 # Lucas Fanha Felix
 
-**Desenvolvedor Full Stack** focado em sistemas web para operação real: dashboards, autenticação, pagamentos, APIs, bancos de dados, integrações e automações.
+**Desenvolvimento web com foco em back-end, APIs e integrações**
 
-Tenho experiência construindo produtos web com **React, TypeScript, Node.js, Express, MySQL e PostgreSQL**, além de integrações com pagamentos, webhooks, envio de e-mails, storage e deploy. Minha base anterior em logística, produção e controle de processos ajuda a desenvolver sistemas pensando em rotina, prazo, dado e uso real.
+Sou formado em Análise e Desenvolvimento de Sistemas. Meu principal projeto é o Capoeira Base, um sistema de gestão que já é usado por uma academia. Antes de trabalhar com software, atuei em logística e ajudei a implantar um sistema de operação e entregas. Essa experiência me ajuda a entender como as pessoas usam um sistema no dia a dia.
 
-## Foco atual
+## Projetos
 
-- Sistemas web para operação, gestão e atendimento
-- Painéis administrativos e dashboards
-- APIs REST, autenticação e permissões
-- Pagamentos, webhooks e integrações externas
-- Banco de dados relacional e modelagem de fluxos
-- Deploy, manutenção e evolução contínua
+- **Capoeira Base:** gestão de alunos, turmas e presenças, com integrações de pagamento por API e webhook. É meu principal projeto de desenvolvimento e estudo. O código é privado.
+- **Meu Camping:** aplicativo para organizar campings e dividir despesas, com registro de compras sem internet. O código é privado.
+- **[Premia](https://github.com/ffelixlucas/rifa-web-app):** plataforma de rifas com reserva de números e painel administrativo. Usei o projeto para apoiar uma arrecadação do TETO.
 
-## Stack
+## Ferramentas e foco atual
 
-**Frontend:** React, TypeScript, JavaScript, Vite, Next.js, Tailwind CSS  
-**Backend:** Node.js, Express, APIs REST, JWT, Socket.io  
-**Banco de dados:** MySQL, PostgreSQL, Sequelize, Drizzle  
-**Integrações:** Mercado Pago, PagBank, Asaas, Resend, Firebase, AWS S3  
-**Ferramentas:** Git, GitHub, Vercel, Railway
+Trabalho em projetos web com JavaScript, TypeScript, Node.js, Express e React. Tenho familiaridade com APIs REST, webhooks, Git e GitHub. Uso Codex e Cursor como apoio ao desenvolvimento e aos estudos.
 
-## Projetos profissionais em destaque
+Busco oportunidades júnior em desenvolvimento back-end e integrações, com espaço para aprender com o time.
 
-| Projeto | Descrição | Stack |
-| --- | --- | --- |
-| [Portfólio](https://ffelixlucas.github.io/) | Portfólio profissional com projetos, stack, integrações e experiência. | HTML, CSS, JavaScript |
-| Capoeira Base | SaaS privado para escolas de capoeira com multi-organização, alunos, eventos, loja, pagamentos, permissões, webhooks e painel administrativo. | TypeScript, Express, React, MySQL, RBAC |
-| Sistema Login | Plataforma privada de acesso e assinaturas para produto digital, com autenticação, pagamentos, relatórios, arquivos e automações operacionais. | React, Express, MySQL, Sequelize, JWT |
-| [LT CashFlow](https://github.com/ffelixlucas/LT-CASHFLOW) | Sistema financeiro pessoal/familiar com extrato, saldo, categorias, conciliação, importação e validações compartilhadas em monorepo. | Next.js, TypeScript, Drizzle, NextAuth, Zod |
-| [Premia](https://premia-app.vercel.app/rifa/9) | Plataforma de rifas online com página pública, reserva de números, painel administrativo, autenticação e controle de disponibilidade. | React, Vite, Express, JWT, PostgreSQL |
-| [Capoeira Nota 10](https://capoeiranota10.com.br/) | Site institucional com foco em presença digital, performance, SEO e apresentação comercial. | Vite, TypeScript, Tailwind, GSAP |
-| [Future Trade](https://futuretrade.com.br/) | Landing page comercial com comunicação direta e apresentação institucional. | Vite, Tailwind CSS, JavaScript |
-
-## Curadoria do GitHub
-
-Meu GitHub prioriza projetos que demonstram construção de produto, backend, banco de dados, integrações, pagamentos, autenticação, dashboards e deploy. Repositórios de estudo básico e experimentos ficam fora dos destaques públicos para manter a leitura do perfil objetiva.
-
-## Contato
-
-- Portfólio: [ffelixlucas.github.io](https://ffelixlucas.github.io/)
-- LinkedIn: [linkedin.com/in/lucasfanhafelix](https://www.linkedin.com/in/lucasfanhafelix/)
-- E-mail: [lucas.fafx@gmail.com](mailto:lucas.fafx@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/lucasfanhafelix/) · [Portfólio](https://ffelixlucas.github.io/)
